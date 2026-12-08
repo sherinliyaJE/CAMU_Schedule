@@ -31,6 +31,7 @@ Add a header/footer displaying copyright information.
 Publish the website in the LocalHost.
 
 ## PROGRAM :
+```
 <html>
     <head>
         <title>Time Table</title>
@@ -39,11 +40,11 @@ Publish the website in the LocalHost.
   <script src="https://maxcdn.bootstrapcdn.com/bootstrap/3.4.1/js/bootstrap.min.js"></script>
 
         
-    </head>
+    </head> 
+      
     <body>
      <table class="table table-hover"  >
-     
-        <tr class="bg-primary">
+      <tr class="bg-primary">
             <td> Day/Time </td>
             <td> Monday </td>
             <td> Tuesday </td>
@@ -144,7 +145,7 @@ Publish the website in the LocalHost.
      </table>
     </body>
 </html>
-
+```
 ## OUTPUT:
 ![alt text](image.png)
 
